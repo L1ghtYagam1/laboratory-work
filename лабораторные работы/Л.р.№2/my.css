@@ -1,0 +1,27 @@
+H1 {
+  text-align: center;
+  color: #0000D0;
+  font: italic small-caps 0.7in tahoma;
+}
+
+P {
+  text-indent: 1.5cm;
+  color: #000080;
+  font-size: large;
+}
+
+P.green_decor {
+  color: green;
+  font: 16pt Arial;
+  text-decoration: underline;
+}
+
+.vert {
+  color: #006060;
+  font: large;
+  writing-mode: tb-rl;
+}
+
+#razr {
+  letter-spacing: 2.5mm;
+}

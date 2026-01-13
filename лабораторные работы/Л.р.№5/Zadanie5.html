@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>Изображения и карты на web-странице</TITLE>
+<STYLE>
+  BODY {
+    background: url(bg.gif) fixed;
+    margin: 20px;
+  }
+  TABLE {
+    width: 50%;
+    height: 100px;
+    text-align: center;
+    border: solid 3px #00FFFF;
+  }
+  TD {
+    padding: 10px;
+  }
+</STYLE>
+</HEAD>
+<BODY>
+
+<H1>Графика и видеофрагменты на web-странице</H1>
+
+<TABLE ALIGN=center>
+  <TR>
+    <TD STYLE="background-color: #A0FFFF;">Непрозрачный фон</TD>
+    <TD STYLE="background-color: transparent;">Прозрачный фон</TD>
+  </TR>
+</TABLE>
+
+<BR><BR>
+
+<IMG SRC="picture.gif" ALT="Пример изображения" WIDTH=200 ALIGN=left HSPACE=20 STYLE="border: groove 3px red;">
+
+<P>
+  Изображение загружено с параметрами. Текст обтекает изображение слева.
+  Это демонстрирует использование ALIGN=left и HSPACE для отступа.
+</P>
+
+<BR CLEAR=all>
+<BR>
+
+<H3>Карта изображения</H3>
+
+<P>Нажмите на регион:</P>
+
+<IMG SRC="russia.gif" ALT="Карта России" WIDTH=360 HEIGHT=200 BORDER=0 USEMAP=#mymap>
+
+<MAP NAME="mymap">
+  <AREA SHAPE="circle" COORDS="120,100,15" HREF="peterburg.html" ALT="Санкт-Петербург">
+  <AREA SHAPE="circle" COORDS="150,120,15" HREF="moscow.html" ALT="Москва">
+  <AREA SHAPE="circle" COORDS="250,180,15" HREF="yakutsk.html" ALT="Якутск">
+</MAP>
+
+</BODY>
+</HTML>

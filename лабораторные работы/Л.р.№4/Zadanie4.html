@@ -1,0 +1,87 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>Таблицы в HTML</TITLE>
+<STYLE>
+  TABLE {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 0 auto;
+  }
+  TD, TH {
+    border: 1px solid #000;
+    padding: 8px;
+    text-align: center;
+  }
+  TH {
+    background-color: #4CAF50;
+    color: white;
+  }
+  TR:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+</STYLE>
+</HEAD>
+<BODY>
+
+<H1 ALIGN=center>Примеры таблиц</H1>
+
+<H2>Таблица 1: Расписание</H2>
+<TABLE BORDER=1 WIDTH=100%>
+  <TR>
+    <TH>День недели</TH>
+    <TH>Понедельник</TH>
+    <TH>Вторник</TH>
+    <TH>Среда</TH>
+  </TR>
+  <TR>
+    <TD>09:00</TD>
+    <TD>Математика</TD>
+    <TD>Русский язык</TD>
+    <TD>История</TD>
+  </TR>
+  <TR>
+    <TD>10:30</TD>
+    <TD>Физика</TD>
+    <TD>Химия</TD>
+    <TD>Биология</TD>
+  </TR>
+  <TR>
+    <TD>12:00</TD>
+    <TD>Информатика</TD>
+    <TD>Литература</TD>
+    <TD>География</TD>
+  </TR>
+</TABLE>
+
+<H2>Таблица 2: Данные продаж</H2>
+<TABLE BORDER=1 WIDTH=100%>
+  <TR BGCOLOR=#A0A0A0>
+    <TH>Квартал</TH>
+    <TH>Продажи (тыс.)</TH>
+    <TH>Прибыль (%)</TH>
+  </TR>
+  <TR>
+    <TD>Q1</TD>
+    <TD>150</TD>
+    <TD>12%</TD>
+  </TR>
+  <TR>
+    <TD>Q2</TD>
+    <TD>200</TD>
+    <TD>15%</TD>
+  </TR>
+  <TR>
+    <TD>Q3</TD>
+    <TD>180</TD>
+    <TD>14%</TD>
+  </TR>
+  <TR>
+    <TD>Q4</TD>
+    <TD>250</TD>
+    <TD>18%</TD>
+  </TR>
+</TABLE>
+
+</BODY>
+</HTML>

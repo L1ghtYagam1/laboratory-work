@@ -1,0 +1,156 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>AJAX примеры</TITLE>
+<STYLE>
+  BODY {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+  }
+  .container {
+    width: 600px;
+    margin: 0 auto;
+  }
+  BUTTON {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 10px 0;
+  }
+  BUTTON:hover {
+    background-color: #45a049;
+  }
+  #result {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 15px;
+    min-height: 50px;
+  }
+  .loading {
+    color: #0066CC;
+    font-weight: bold;
+  }
+  .error {
+    color: #CC0000;
+  }
+  .success {
+    color: #00AA00;
+  }
+</STYLE>
+<SCRIPT>
+  function loadData() {
+    var resultDiv = document.getElementById("result");
+    resultDiv.innerHTML = '<P CLASS="loading">Загрузка данных...</P>';
+    
+    // Имитация AJAX запроса с setTimeout
+    setTimeout(function() {
+      var data = {
+        title: "Данные успешно загружены!",
+        items: [
+          "Элемент 1",
+          "Элемент 2",
+          "Элемент 3",
+          "Элемент 4"
+        ]
+      };
+      
+      var html = '<P CLASS="success">' + data.title + '</P>';
+      html += '<UL>';
+      for (var i = 0; i < data.items.length; i++) {
+        html += '<LI>' + data.items[i] + '</LI>';
+      }
+      html += '</UL>';
+      resultDiv.innerHTML = html;
+    }, 1500);
+  }
+  
+  function fetchUserData() {
+    var userId = document.getElementById("userId").value;
+    var resultDiv = document.getElementById("result");
+    
+    if (!userId) {
+      resultDiv.innerHTML = '<P CLASS="error">Введите ID пользователя!</P>';
+      return;
+    }
+    
+    resultDiv.innerHTML = '<P CLASS="loading">Загрузка профиля пользователя...</P>';
+    
+    setTimeout(function() {
+      var userData = {
+        id: userId,
+        name: "Пользователь #" + userId,
+        email: "user" + userId + "@example.com",
+        status: "Активен"
+      };
+      
+      var html = '<P CLASS="success">Профиль пользователя:</P>';
+      html += '<P><STRONG>ID:</STRONG> ' + userData.id + '</P>';
+      html += '<P><STRONG>Имя:</STRONG> ' + userData.name + '</P>';
+      html += '<P><STRONG>Email:</STRONG> ' + userData.email + '</P>';
+      html += '<P><STRONG>Статус:</STRONG> ' + userData.status + '</P>';
+      resultDiv.innerHTML = html;
+    }, 1000);
+  }
+  
+  function sendForm() {
+    var name = document.getElementById("formName").value;
+    var message = document.getElementById("formMessage").value;
+    var resultDiv = document.getElementById("result");
+    
+    if (!name || !message) {
+      resultDiv.innerHTML = '<P CLASS="error">Заполните все поля!</P>';
+      return;
+    }
+    
+    resultDiv.innerHTML = '<P CLASS="loading">Отправка формы...</P>';
+    
+    setTimeout(function() {
+      var html = '<P CLASS="success">Форма успешно отправлена!</P>';
+      html += '<P><STRONG>От:</STRONG> ' + name + '</P>';
+      html += '<P><STRONG>Сообщение:</STRONG> ' + message + '</P>';
+      resultDiv.innerHTML = html;
+      
+      document.getElementById("formName").value = "";
+      document.getElementById("formMessage").value = "";
+    }, 1200);
+  }
+  
+  function clearResult() {
+    document.getElementById("result").innerHTML = "";
+  }
+</SCRIPT>
+</HEAD>
+<BODY>
+
+<DIV CLASS="container">
+  <H1>AJAX и асинхронные запросы</H1>
+  
+  <H2>1. Загрузить данные</H2>
+  <BUTTON ONCLICK="loadData()">Загрузить данные</BUTTON>
+  <BUTTON ONCLICK="clearResult()">Очистить</BUTTON>
+  
+  <H2>2. Поиск профиля пользователя</H2>
+  <P>
+    <INPUT TYPE="number" ID="userId" PLACEHOLDER="Введите ID пользователя" MIN="1" MAX="100">
+    <BUTTON ONCLICK="fetchUserData()">Поиск</BUTTON>
+  </P>
+  
+  <H2>3. Отправить форму</H2>
+  <P>
+    <INPUT TYPE="text" ID="formName" PLACEHOLDER="Ваше имя">
+  </P>
+  <P>
+    <TEXTAREA ID="formMessage" PLACEHOLDER="Ваше сообщение" ROWS="4" COLS="40"></TEXTAREA>
+  </P>
+  <P>
+    <BUTTON ONCLICK="sendForm()">Отправить</BUTTON>
+  </P>
+  
+  <DIV ID="result"></DIV>
+</DIV>
+
+</BODY>
+</HTML>

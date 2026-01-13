@@ -1,0 +1,83 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>JavaScript в HTML</TITLE>
+<SCRIPT>
+  function sayHello() {
+    alert("Привет! Добро пожаловать на сайт!");
+  }
+  
+  function calculateSum() {
+    var num1 = parseFloat(document.getElementById("num1").value);
+    var num2 = parseFloat(document.getElementById("num2").value);
+    var sum = num1 + num2;
+    document.getElementById("result").innerHTML = "Сумма: " + sum;
+  }
+  
+  function changeColor() {
+    var color = document.getElementById("colorSelect").value;
+    document.body.style.backgroundColor = color;
+  }
+  
+  function toggleText() {
+    var text = document.getElementById("myText");
+    if (text.style.display === "none") {
+      text.style.display = "block";
+    } else {
+      text.style.display = "none";
+    }
+  }
+</SCRIPT>
+<STYLE>
+  BODY {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+  }
+  BUTTON {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  BUTTON:hover {
+    background-color: #45a049;
+  }
+  INPUT {
+    padding: 5px;
+    margin: 5px;
+  }
+</STYLE>
+</HEAD>
+<BODY>
+
+<H1>Примеры использования JavaScript</H1>
+
+<H2>1. Простой alert</H2>
+<BUTTON ONCLICK="sayHello()">Нажми меня!</BUTTON>
+
+<H2>2. Калькулятор суммы</H2>
+<P>
+  Число 1: <INPUT TYPE="number" ID="num1" VALUE="10">
+  Число 2: <INPUT TYPE="number" ID="num2" VALUE="20">
+  <BUTTON ONCLICK="calculateSum()">Вычислить сумму</BUTTON>
+</P>
+<P ID="result"></P>
+
+<H2>3. Изменение цвета фона</H2>
+<SELECT ID="colorSelect" ONCHANGE="changeColor()">
+  <OPTION VALUE="white">Белый</OPTION>
+  <OPTION VALUE="lightblue">Светло-синий</OPTION>
+  <OPTION VALUE="lightyellow">Светло-жёлтый</OPTION>
+  <OPTION VALUE="lightgreen">Светло-зелёный</OPTION>
+  <OPTION VALUE="lightpink">Светло-розовый</OPTION>
+</SELECT>
+
+<H2>4. Скрыть/показать текст</H2>
+<BUTTON ONCLICK="toggleText()">Показать/Скрыть текст</BUTTON>
+<P ID="myText">Если добавить к числу 10, число 20 получеться 30</P>
+
+</BODY>
+</HTML>

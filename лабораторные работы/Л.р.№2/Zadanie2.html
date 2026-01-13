@@ -1,0 +1,33 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>Использование CSS стилей в HTML-документе</TITLE>
+<LINK REL=STYLESHEET HREF="my.css">
+<STYLE>
+  P.green_decor { color: green; font: 16pt; text-decoration: underline; }
+  .vert { color: #006060; font: large; writing-mode: tb-rl; }
+  #razr { letter-spacing: 2.5mm; }
+</STYLE>
+</HEAD>
+<BODY>
+
+<H1>Параметры заголовка заданы внешним CSS</H1>
+
+<P CLASS="green_decor">
+  Параметры этого параграфа заданы с помощью внутреннего использования CSS (класс "green_decor" тэга P).
+</P>
+
+<P>
+  Свойства абзаца, цвета и размера шрифта этого параграфа наследуются из внешнего CSS.
+</P>
+
+<CENTER>
+  <SPAN CLASS="vert">Вертикальный текст: класс vert.</SPAN>
+</CENTER>
+
+<P ID="razr">
+  <SPAN STYLE="color: red; font-size: 1cm;">В</SPAN>строенное и внутреннее задание CSS.
+</P>
+
+</BODY>
+</HTML>

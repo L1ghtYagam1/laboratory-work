@@ -1,0 +1,87 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+<HTML>
+<HEAD>
+<TITLE>Гиперссылки и формы</TITLE>
+<STYLE>
+  BODY {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+  }
+  A {
+    color: #0066CC;
+    text-decoration: none;
+  }
+  A:hover {
+    text-decoration: underline;
+    color: #FF6600;
+  }
+  FORM {
+    width: 400px;
+    margin: 20px 0;
+  }
+  INPUT, TEXTAREA, SELECT {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+  }
+  INPUT[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+  }
+</STYLE>
+</HEAD>
+<BODY>
+
+<H1>Гиперссылки и формы</H1>
+
+<H2>Примеры гиперссылок:</H2>
+<UL>
+  <LI><A HREF="index.html">На главную страницу</A></LI>
+  <LI><A HREF="page1.html">Страница 1</A></LI>
+  <LI><A HREF="page2.html">Страница 2</A></LI>
+  <LI><A HREF="https://www.google.com" TARGET="_blank">Внешняя ссылка Google</A></LI>
+  <LI><A HREF="mailto:example@mail.com">Написать письмо</A></LI>
+</UL>
+
+<H2>Форма обратной связи:</H2>
+
+<FORM METHOD="POST" ACTION="submit.php">
+  <P>
+    <LABEL>Ваше имя:</LABEL><BR>
+    <INPUT TYPE="text" NAME="name" REQUIRED>
+  </P>
+  
+  <P>
+    <LABEL>Электронная почта:</LABEL><BR>
+    <INPUT TYPE="email" NAME="email" REQUIRED>
+  </P>
+  
+  <P>
+    <LABEL>Тема:</LABEL><BR>
+    <SELECT NAME="topic">
+      <OPTION VALUE="">-- Выберите тему --</OPTION>
+      <OPTION VALUE="support">Техническая поддержка</OPTION>
+      <OPTION VALUE="info">Информация</OPTION>
+      <OPTION VALUE="feedback">Отзыв</OPTION>
+    </SELECT>
+  </P>
+  
+  <P>
+    <LABEL>Сообщение:</LABEL><BR>
+    <TEXTAREA NAME="message" ROWS="5" COLS="40" REQUIRED></TEXTAREA>
+  </P>
+  
+  <P>
+    <INPUT TYPE="checkbox" NAME="agreement"> Согласен с условиями обработки данных
+  </P>
+  
+  <P>
+    <INPUT TYPE="submit" VALUE="Отправить">
+    <INPUT TYPE="reset" VALUE="Очистить">
+  </P>
+</FORM>
+
+</BODY>
+</HTML>
